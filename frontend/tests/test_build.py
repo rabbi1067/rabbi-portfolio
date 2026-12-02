@@ -203,8 +203,8 @@ class PortfolioBuildTests(unittest.TestCase):
         for path in (self.root/'content/projects').glob('*.json'):
             added=build.read_json(path).get('added_date')
             if added:
-                expected_dates.append(date_type.fromisoformat(added).strftime('%b %d, %Y'))
-        stamps=re.findall(r'Added [A-Z][a-z]{2} \d{2}, \d{4}',self.output)
+                expected_dates.append(build.pretty_date(added))
+        stamps=re.findall(r'Added [A-Z][a-z]{2} \d{1,2}, \d{4}',self.output)
         self.assertEqual(sorted(stamps),sorted('Added '+expected for expected in expected_dates))
         self.assertIn('<span class="proj-cat">Research</span>',self.output)
         view_all=self.document.root.find(id='view-all-projects')
@@ -213,9 +213,9 @@ class PortfolioBuildTests(unittest.TestCase):
         else:
             self.assertIsNone(view_all)
         media=self.json('content/projects/bmi-calculator.json')
-        media.update(id='doctor-cards',title='Doctor cards',category='Backend',order=10,featured=False,added_date='2026-11-05',
+        media.update(id='doctor-cards',title='Doctor cards',category='Backend',order=10,featured=False,added_date='2099-11-05',
                      gallery=[dict(image='/portfolio/uploads/new-project.png',alt='Gallery alt',caption='Gallery caption') for _ in range(2)])
-        for n,day in enumerate(['2026-11-06','2026-11-07','2026-11-08','2026-11-09','2026-11-10']):
+        for n,day in enumerate(['2099-11-06','2099-11-07','2099-11-08','2099-11-09','2099-11-10']):
             extra={**media,'id':f'batch-{n}','title':f'Batch {n}','gallery':[dict(image='images/fr.png',alt=f'Batch alt {n}',caption=f'Batch shot {n}')],'added_date':day,'order':11+n}
             self.write(f'content/projects/batch-{n}.json',extra)
         self.write('content/projects/doctor-cards.json',media)
