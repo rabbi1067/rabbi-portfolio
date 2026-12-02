@@ -1,0 +1,72 @@
+{
+  "id": "notelagbe",
+  "title": "NoteLagbe",
+  "description": "Production full-stack academic archive, anonymous 5-axis faculty review platform, and 10-in-1 student productivity suite engineered for Southeast University (194+ courses, 397 faculty profiles). Built with a decoupled Next.js 16 & React 19 frontend on Vercel and a Dockerized Spring Boot 3.3.5 (Java 21) backend on Render—featuring TiDB Cloud (MySQL 8), Cloudflare R2 & Cloudinary storage, Bucket4j rate limiting, SSE + BroadcastChannel real-time sync, AI Exam Revision Copilot, and 65 automated JUnit 5 security/regression tests.",
+  "details": "",
+  "category": "Web Development",
+  "tags": [
+    "Full-Stack Architecture",
+    "AI Exam Copilot",
+    "Real-Time SSE",
+    "Role-Based Access"
+  ],
+  "stack": [
+    "Next.js 16",
+    "React 19",
+    "TypeScript",
+    "Tailwind CSS",
+    "Java 21",
+    "Spring Boot",
+    "TiDB / MySQL 8",
+    "Cloudflare R2",
+    "Cloudinary",
+    "Docker"
+  ],
+  "icon": "📘",
+  "status": "Live",
+  "status_style": "status-done",
+  "github_url": "https://github.com/rabbi1067/noteLagbe",
+  "demo_url": "https://note-lagbe-sandy.vercel.app/",
+  "documentation_url": "",
+  "links": [],
+  "thumbnail": "uploads/notelagbe-hero.jpg",
+  "thumbnail_alt": "NoteLagbe landing page with live faculty and course search, department filters, and platform scale metrics",
+  "gallery": [
+    {
+      "image": "uploads/notelagbe-courses.jpg",
+      "alt": "NoteLagbe courses and notes catalog showing curriculum courses, assigned faculty, material status badges, and resource filters",
+      "caption": "Courses & Resource Catalog"
+    },
+    {
+      "image": "uploads/notelagbe-course-detail.jpg",
+      "alt": "NoteLagbe course detail workspace featuring AI Exam Revision Copilot, offline ZIP study pack, and faculty-partitioned materials",
+      "caption": "Course Vault, AI Copilot & Offline ZIP"
+    },
+    {
+      "image": "uploads/notelagbe-faculty-directory.jpg",
+      "alt": "NoteLagbe faculty directory indexing 397 Southeast University instructors with office rooms, initials, and question archives",
+      "caption": "Faculty Directory & Question Archives"
+    },
+    {
+      "image": "uploads/notelagbe-student-tools.jpg",
+      "alt": "NoteLagbe student productivity suite with CGPA, tuition, cover page, and routine tools alongside SEU Campus Live chat",
+      "caption": "Student Productivity Suite & Live Chat"
+    },
+    {
+      "image": "uploads/notelagbe-contribute.jpg",
+      "alt": "NoteLagbe peer academic crowdsourcing submission portal for uploading notes and exam papers to unlock course rewards",
+      "caption": "Peer Crowdsourcing & Material Upload"
+    },
+    {
+      "image": "uploads/notelagbe-leaderboard.jpg",
+      "alt": "NoteLagbe contributor leaderboard highlighting top student contributors, points, and department filters",
+      "caption": "Contributor Leaderboard & Recognition"
+    }
+  ],
+  "featured": true,
+  "order": 0,
+  "published": true,
+  "start_date": "",
+  "completion_date": "",
+  "added_date": "2026-12-02"
+}
